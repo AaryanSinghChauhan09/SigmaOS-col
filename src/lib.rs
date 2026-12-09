@@ -1,4 +1,4 @@
-//! col — filter reverse linefeeds/backspaces into overstrike columns
+//! SigmaOS-col — filter reverse linefeeds/backspaces into overstrike columns
 //!
 //! Part of the SigmaOS multi-repository component ecosystem. This crate
 //! declares its interface in `COMPONENT.toml` (`provides` / `depends_on`).

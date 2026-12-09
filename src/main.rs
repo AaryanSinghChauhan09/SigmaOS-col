@@ -1,8 +1,8 @@
-//! col — thin CLI entry point.
+//! SigmaOS-col — thin CLI entry point.
 //!
 //! The library lives in `src/lib.rs`; this binary only wires argv/stdout.
 
-use col_lib::{Component, ComponentLifecycle};
+use sigmaos_col::{Component, ComponentLifecycle};
 
 fn main() {
     let mut component = Component::new();

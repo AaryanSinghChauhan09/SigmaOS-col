@@ -1,5 +1,5 @@
 [component]
-name = "col"
+name = "SigmaOS-col"
 tier = 2
 stability = "scaffold"
 language = "rust"

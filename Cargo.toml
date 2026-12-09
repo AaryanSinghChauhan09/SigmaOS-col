@@ -1,20 +1,24 @@
 [package]
-name = "col"
+name = "sigmaos-col"
 version = "0.1.0"
 edition = "2021"
 rust-version = "1.75"
 authors = ["SigmaOS Contributors"]
 description = "SigmaOS component: col"
-repository = "https://github.com/AaryanSinghChauhan09/col"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-col"
 license = "GPL-3.0-or-later"
 keywords = ["sigmaos", "os", "systems"]
 categories = ["os"]
 publish = false
 
 [lib]
-name = "col_lib"
+name = "sigmaos_col"
 path = "src/lib.rs"
 crate-type = ["rlib"]
+
+[[bin]]
+name = "col"
+path = "src/main.rs"
 
 [dependencies]
 thiserror = "1.0"
