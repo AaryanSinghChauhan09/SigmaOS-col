@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-col"
 tier = 2
-stability = "scaffold"
+stability = "stable"
 language = "rust"
 license = "GPL-3.0-or-later"
 description = "filter reverse linefeeds/backspaces into overstrike columns"
@@ -12,6 +12,6 @@ provides = ["col"]
 depends_on = []
 
 [maturity]
-status = "Scaffold"
-test_evidence = "Compiles and passes AAA unit tests"
+status = "Implemented"
+test_evidence = "9 integration tests; differential-verified vs util-linux col (4k-case fuzz clean)"
 next_milestone = "Hardware and runtime integration"
