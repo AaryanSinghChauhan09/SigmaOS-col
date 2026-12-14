@@ -10,8 +10,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Description:** filter reverse linefeeds/backspaces into overstrike columns
 - **Implementation:** Rust crate — 2 source file(s), ~702 LOC
 - **Language:** rust · **Maturity:** Implemented
-- **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** chore: fleet files (AGENTS/tools-sigmaos/status) + final fixes (2026-12-09)
+- **Tests:** `tests/` present · **CI workflows:** 3
+- **Last commit:** docs: add current working and connection status (2026-12-12)
 - **Working tree:** clean
 
 ## Connection status
