@@ -238,7 +238,7 @@ fn update_cur_line(st: &mut State, opts: &ColOpts) {
         }
     }
     if nmove < 0 {
-        let back = nmove.unsigned_abs().min(st.cur as usize) as isize;
+        let back = nmove.unsigned_abs().min(st.cur) as isize;
         st.cur -= back as usize;
         nmove += back;
         if nmove < 0 {
@@ -271,12 +271,10 @@ fn update_cur_line(st: &mut State, opts: &ColOpts) {
 
 /// Store one graphic character on the current row.
 fn process_char(st: &mut State, opts: &ColOpts, ch: char, next: &mut dyn FnMut() -> Option<char>) {
-    if !is_graphic(ch) {
-        if handle_not_graphic(st, opts, ch, next) {
-            return;
-        }
-        // -p: unknown control char falls through and is stored.
+    if !is_graphic(ch) && handle_not_graphic(st, opts, ch, next) {
+        return;
     }
+    // -p: unknown control char falls through and is stored.
 
     // upstream: (size_t)cur_line != this_line - adjust  (cast wraps negatives)
     if (st.cur_line as usize) != ((this_line(st) - st.adjust) as usize) {
