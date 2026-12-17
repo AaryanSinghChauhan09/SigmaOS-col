@@ -19,3 +19,7 @@ cargo fmt --check
 - NO DEMO & NO STUB — real working code only.
 - Fidelity target: byte-identical observable behaviour vs the reference
   `col` tool where applicable.
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-col-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
