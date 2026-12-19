@@ -1,6 +1,6 @@
 ---
 name: sigmaos-col-maintenance
-description: Maintain SigmaOS-col (system): filter reverse linefeeds/backspaces into overstrike columns
+description: "Maintain SigmaOS-col (system): filter reverse linefeeds/backspaces into overstrike columns"
 ---
 
 # SigmaOS-col Maintenance & Parity Skill
