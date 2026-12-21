@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  col
+- Provides:  `col`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
