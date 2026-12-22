@@ -6,7 +6,7 @@ filter reverse linefeeds/backspaces into overstrike columns
 - **Engine:** col
 - **Tier:** 2
 - **Language:** Rust
-- **Provides:** col
+- **Provides:** `col`
 
 Part of the [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS)
 multi-repository component ecosystem.
