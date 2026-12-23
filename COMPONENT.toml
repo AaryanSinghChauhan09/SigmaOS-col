@@ -8,7 +8,7 @@ description = "filter reverse linefeeds/backspaces into overstrike columns"
 upstream = []
 
 [contract]
-provides = ["col"]
+provides = ["col", "sigmaos-col"]
 depends_on = []
 
 [maturity]
