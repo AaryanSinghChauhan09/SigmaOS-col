@@ -2,6 +2,7 @@
 
 - [Home](Home.md)
 - [col_Wiki](col_Wiki.md) — SigmaOS-col Component Wiki
+- [Development-Plan](Development-Plan.md) — SigmaOS-col — Development Plan
 
 ## Fleet
 
