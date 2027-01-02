@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 //! col — filter out reverse line feeds from input.
 
 use sigmaos_col::{run_stdin, ColOpts};
